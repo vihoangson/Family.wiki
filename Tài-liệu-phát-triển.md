@@ -1,5 +1,7 @@
 # Các function cần chú ý:
 
+** Javascript **
+
 ```
 alert(message, text, type);
 
