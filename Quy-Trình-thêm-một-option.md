@@ -13,4 +13,8 @@
 
 
 ## Sử dụng 
+**Trong view**
 > <?= $options["size-video"]->option_content  ?>
+
+**Trong controller**
+$this->options
