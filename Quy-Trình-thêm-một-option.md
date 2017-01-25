@@ -13,4 +13,4 @@
 
 
 ## Sử dụng 
-> <?= $option["size-video"]->option_content ?>
+> <?= $options["size-video"]->option_content  ?>
