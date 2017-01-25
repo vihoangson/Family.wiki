@@ -17,4 +17,4 @@
 > <?= $options["size-video"]->option_content  ?>
 
 **Trong controller**
-$this->options
+> $this->options
