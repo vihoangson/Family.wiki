@@ -1,5 +1,5 @@
-Quy Trình thêm một option
-Thêm đoạn này để điều khiển
+# Quy Trình thêm một option
+## Thêm đoạn này để điều khiển
 
 `	<hr>`
 
@@ -10,3 +10,7 @@ Thêm đoạn này để điều khiển
 			`<button class="btn btn-default save-button">Save</button>`
 		`</div>`
 	`</div>`
+
+
+## Sử dụng 
+> <?= $option["size-video"]->option_content ?>
